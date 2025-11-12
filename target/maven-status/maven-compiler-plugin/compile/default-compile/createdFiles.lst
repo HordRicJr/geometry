@@ -1,0 +1,10 @@
+tg\univlome\epl\dad\geometry\Geometry$1.class
+tg\univlome\epl\dad\geometry\entities\Point.class
+tg\univlome\epl\dad\geometry\Geometry.class
+tg\univlome\epl\dad\geometry\exceptions\GeometryException.class
+tg\univlome\epl\dad\geometry\services\CercleService.class
+tg\univlome\epl\dad\geometry\services\GenericService.class
+tg\univlome\epl\dad\geometry\services\PointService.class
+tg\univlome\epl\dad\geometry\entities\Figure.class
+tg\univlome\epl\dad\geometry\services\FigureService.class
+tg\univlome\epl\dad\geometry\entities\Cercle.class
